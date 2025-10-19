@@ -30,12 +30,41 @@ Below, we've provided an outline for your response but feel free to modify it as
 
 ### Response
 
-[Replace with your explanation of the concept with an analogy]
+According to MDN, a function is a set of statements that perform a task. It takes an input and returns an output 
 
-Check out this example:
+You can think of a function as an employee and you are it's boss. You give it a role, a job do and it will complete it.
 
 ```js
-// Add your example here
+const multiply = (num1, num2) => {
+    return num1 * num2
+}
+console.log(multiply(5, 10))
+//returns 50
 ```
 
-[Replace with your explanation of the example and explanation of the syntax]
+This function (specifically an `arrow funcion`) named multiply takes in two `parameters`, num1 and num2. In the `code block` it takes the two numbers given and `returns` the value of those two numbers multiplied. You `call` or `invoke` the function by writing out the function name plus the values of its parameters in parentheses if any.
+
+An `arrow function` is the shorter and the recommended way to write a function. The syntax looks like this:
+```js
+const functionName = (parameters) => {
+
+}
+```
+
+A `parameter` is a placeholder for whatever values that are passed through the function. They allow functions to take in an input and use them.
+
+`Code blocks` are the code that go inbetween the curly braces of your function. They allow for multiple statements to be treated like one big unit. 
+
+A `return statement` ends the execution of the function and "returns" or gives back the value of your code to the function caller.
+
+`Calling` or `invoking` are interchangeable terms refering to the action of executing the code inside of your function. An example is this:
+```js
+const func = (name) => [
+    return name
+]
+//You have a function that takes in a parameter called name and returns the value of that parameter
+
+func(yourName)
+//You are calling this function, telling it to run this code, using 'yourName' as the value for name.
+
+//In this senario you wont see anything in the console because console.log() is not being used.
